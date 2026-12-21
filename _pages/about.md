@@ -30,6 +30,7 @@ News
 
 ### 2026
 
+* 11/2026: 📚 New preprint on training-free in-context segmentation of surgical videos: <a href="https://arxiv.org/pdf/2611.26734" target="_blank" rel="noopener noreferrer">INCISE</a>.
 * 08/2026: 👨🏻‍💻 Started Applied Scientist Internship at **Amazon**.
 * 07/2026: 📚 Paper on Pathology Foundation Models accepted to **MedFMB @ ECCV 2026**: <a href="https://nsapkota417.github.io/final_bm1b.pdf" target="_blank" rel="noopener noreferrer">BM1b</a>.
 * 06/2026: 📚 Paper on Surgical Video Segmentation accepted to **MICCAI 2026**: <a href="https://link-springer-com.proxy.library.nd.edu/chapter/10.1007/978-3-032-38233-7_48" target="_blank" rel="noopener noreferrer">D-GEM</a>.
