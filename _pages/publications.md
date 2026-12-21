@@ -13,6 +13,13 @@ Please find my full list of publications on the <a href="https://scholar.google.
 ## 2026
 
 <div class="publication-item">
+<a href="https://arxiv.org/pdf/2611.26734" target="_blank" rel="noopener noreferrer"><strong>INCISE: Training-Free In-Context Segmentation of Surgical Videos.</strong></a><br>
+<span class="publication-tag">Surgical Video Segmentation</span><br>
+Yifan Xu, Bofang Zheng, Guangyu Meng, <strong><u>Nishchal Sapkota</u></strong>, Xianshi Ma, Xu Cao, Tianjiao Yu, and Danny Z. Chen.<br>
+<span class="publication-venue">arXiv preprint, 2026</span>
+</div>
+
+<div class="publication-item">
 <a href="https://nsapkota417.github.io/final_bm1b.pdf" target="_blank" rel="noopener noreferrer"><strong>BM1b: Data-Efficient Scaling of Bone Marrow Foundation Models through Domain-Specific Self-Supervised Learning and Dense Morphology-Preserving Representation Learning.</strong></a><br>
 <span class="publication-tag">Pathology Foundation Model</span><br>
 <strong><u>Nishchal Sapkota</u></strong>, Reyhan Kevser Keser, Yanglan Ou, Steven S. Huang, Dong Chen, Eric D. Hsi, Jansen Seheult, and Wenchao Han.<br>
