@@ -138,6 +138,13 @@
   }
 }
 
+.author__avatar img[src*="profile-santorini.png"] {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 67% 67%;
+  object-view-box: inset(44% 16% 16% 42%);
+}
+
 .author__content {
   display: table-cell;
   vertical-align: top;
